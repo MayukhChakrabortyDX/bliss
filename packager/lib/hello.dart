@@ -1,5 +1,3 @@
-void hello() {
-	
-	
+void main(List<String> args) {
 	
 }
